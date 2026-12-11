@@ -29,22 +29,22 @@ const Projects = () => {
   ];
 
   return (
-    <div name='projects' className='w-full min-h-screen bg-slate-800 text-gray-300'>
-      <div className='max-w-[1000px] mx-auto p-4 flex flex-col justify-center w-full h-full'>
+    <div name='projects' className='w-full bg-slate-800 text-gray-300 py-20'>
+      <div className='max-w-[1000px] mx-auto p-4 flex flex-col justify-center w-full'>
         <div className='pb-8 w-full flex justify-center items-center flex-col'>
           <p className='text-4xl font-bold inline border-b-4 border-cyan-500'>
             Projekte
           </p>
-          <p className='py-6 text-xl'>
+          <p className='py-6 text-xl text-center'>
             Hier sind einige meiner aktuellen Projekte
           </p>
         </div>
 
-        <div className='grid sm:grid-cols-2 md:grid-cols-2 gap-8'>
+        <div className='grid sm:grid-cols-2 gap-8'>
           {projects.map((project) => (
-            <div 
-              key={project.id} 
-              className='bg-slate-900 rounded-lg shadow-lg shadow-[#040c16] hover:scale-105 duration-300 p-6'
+            <div
+              key={project.id}
+              className='flex flex-col bg-slate-900 rounded-lg shadow-lg shadow-[#040c16] hover:scale-105 duration-300 p-6'
             >
               <h3 className='text-2xl font-bold text-cyan-500 mb-2'>
                 {project.title}
@@ -54,7 +54,7 @@ const Projects = () => {
               </p>
               <div className='flex flex-wrap gap-2 mb-4'>
                 {project.tech.map((tech, index) => (
-                  <span 
+                  <span
                     key={index}
                     className='px-3 py-1 bg-cyan-900 rounded-full text-sm'
                   >
@@ -62,8 +62,8 @@ const Projects = () => {
                   </span>
                 ))}
               </div>
-              <div className='flex gap-4'>
-                <a 
+              <div className='flex gap-4 mt-auto'>
+                <a
                   href={project.github}
                   target='_blank'
                   rel='noopener noreferrer'
@@ -72,7 +72,7 @@ const Projects = () => {
                   Code
                 </a>
                 {project.demo !== '#' && (
-                  <a 
+                  <a
                     href={project.demo}
                     target='_blank'
                     rel='noopener noreferrer'
