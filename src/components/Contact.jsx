@@ -5,30 +5,35 @@ const Contact = () => {
 
   const onSubmit = async (event) => {
     event.preventDefault();
+    const form = event.target;
     setResult("Wird gesendet...");
-    
-    const formData = new FormData(event.target);
+
+    const formData = new FormData(form);
     formData.append("access_key", "d8d02693-af4a-4c5f-bfd3-389e2e52c79f");
 
-    const response = await fetch("https://api.web3forms.com/submit", {
-      method: "POST",
-      body: formData
-    });
+    try {
+      const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        body: formData
+      });
 
-    const data = await response.json();
+      const data = await response.json();
 
-    if (data.success) {
-      setResult("✅ Nachricht erfolgreich gesendet!");
-      event.target.reset();
-      setTimeout(() => setResult(""), 5000); // Nachricht nach 5 Sekunden ausblenden
-    } else {
-      setResult("❌ Fehler beim Senden. Bitte versuche es erneut.");
+      if (data.success) {
+        setResult("✅ Nachricht erfolgreich gesendet!");
+        form.reset();
+        setTimeout(() => setResult(""), 5000);
+      } else {
+        setResult("❌ Fehler beim Senden. Bitte versuche es erneut.");
+      }
+    } catch {
+      setResult("❌ Keine Verbindung. Bitte versuche es später erneut.");
     }
   };
 
   return (
-    <div name='contact' className='w-full min-h-screen bg-slate-900 text-gray-300 py-20'>
-      <div className='max-w-[600px] mx-auto p-4 flex flex-col justify-center w-full h-full'>
+    <div name='contact' className='w-full bg-slate-900 text-gray-300 py-20'>
+      <div className='max-w-[600px] mx-auto p-4 flex flex-col justify-center w-full'>
         <div className='pb-8 text-center'>
           <p className='text-4xl font-bold inline border-b-4 border-cyan-500'>
             Kontakt
@@ -80,4 +85,3 @@ const Contact = () => {
 };
 
 export default Contact;
-
