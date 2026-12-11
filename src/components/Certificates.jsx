@@ -20,20 +20,20 @@ const Certificates = () => {
   ];
 
   return (
-    <div name='certificates' className='w-full min-h-screen bg-slate-900 text-gray-300'>
-      <div className='max-w-[1000px] mx-auto p-4 flex flex-col justify-center w-full h-full'>
+    <div name='certificates' className='w-full bg-slate-900 text-gray-300 py-20'>
+      <div className='max-w-[1000px] mx-auto p-4 flex flex-col justify-center w-full'>
         <div className='pb-8 w-full flex justify-center items-center flex-col'>
           <p className='text-4xl font-bold inline border-b-4 border-cyan-500'>
             Zertifikate
           </p>
-          <p className='py-6 text-xl'>
+          <p className='py-6 text-xl text-center'>
             Meine abgeschlossenen Kurse und Zertifizierungen
           </p>
         </div>
 
         <div className='grid sm:grid-cols-2 gap-8'>
           {certificates.map((cert) => (
-            <div 
+            <div
               key={cert.id}
               className='bg-slate-800 rounded-lg shadow-lg shadow-[#040c16] hover:scale-105 duration-300 p-6 flex flex-col items-center'
             >
@@ -49,7 +49,7 @@ const Certificates = () => {
         </div>
 
         <div className='mt-8 text-center'>
-          <a 
+          <a
             href='https://www.linkedin.com/in/schumacher-leon/details/certifications'
             target='_blank'
             rel='noopener noreferrer'
