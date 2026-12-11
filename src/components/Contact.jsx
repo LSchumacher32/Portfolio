@@ -32,7 +32,7 @@ const Contact = () => {
   };
 
   return (
-    <div name='contact' className='w-full bg-slate-900 text-gray-300 py-20'>
+    <div name='contact' className='w-full bg-slate-800 text-gray-300 py-20'>
       <div className='max-w-[600px] mx-auto p-4 flex flex-col justify-center w-full'>
         <div className='pb-8 text-center'>
           <p className='text-4xl font-bold inline border-b-4 border-cyan-500'>
@@ -45,21 +45,21 @@ const Contact = () => {
 
         <form onSubmit={onSubmit} className='flex flex-col gap-4'>
           <input
-            className='bg-slate-800 p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-cyan-500 text-white'
+            className='bg-slate-900 p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-cyan-500 text-white'
             type='text'
             placeholder='Name'
             name='name'
             required
           />
           <input
-            className='bg-slate-800 p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-cyan-500 text-white'
+            className='bg-slate-900 p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-cyan-500 text-white'
             type='email'
             placeholder='E-Mail'
             name='email'
             required
           />
           <textarea
-            className='bg-slate-800 p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-cyan-500 text-white'
+            className='bg-slate-900 p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-cyan-500 text-white'
             name='message'
             rows='6'
             placeholder='Deine Nachricht...'
