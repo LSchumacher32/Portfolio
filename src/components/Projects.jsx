@@ -4,10 +4,10 @@ const Projects = () => {
   const projects = [
     {
       id: 1,
-      title: 'UserManagement-API',
-      description: 'Benutzerverwaltung mit CRUD-Endpunkten, Eingabevalidierung und zentraler Fehlerbehandlung.',
-      tech: ['C#', 'ASP.NET Core', 'Swagger'],
-      github: 'https://github.com/LSchumacher32/UserManagementAPI',
+      title: 'LogiTrack-API',
+      description: 'Lager- und Bestellverwaltung mit JWT-Authentifizierung, rollenbasierter Zugriffskontrolle (User/Manager), Caching und persistenter Speicherung.',
+      tech: ['C#', 'ASP.NET Core', 'EF Core', 'SQLite', 'JWT', 'Swagger'],
+      github: 'https://github.com/LSchumacher32/LogiTrack',
       demo: '#',
     },
     {
@@ -25,14 +25,6 @@ const Projects = () => {
       tech: ['C#', '.NET 10', 'ASP.NET Core Razor Pages', 'ASP.NET Core Identity', 'EF Core', 'SQL Server'],
       github: 'https://github.com/LSchumacher32/SafeVault',
       demo: '#',
-    },
-    {
-      id: 3,
-      title: 'Mein Portfolio',
-      description: 'Modernes, responsives Portfolio mit React und Vite',
-      tech: ['React', 'Vite', 'TailwindCSS', 'Web3Forms'],
-      github: 'https://github.com/LSchumacher32/Portfolio',
-      demo: 'https://leon-schumacher.vercel.app',
     },
   ];
 
