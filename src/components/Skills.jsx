@@ -16,8 +16,8 @@ const Skills = () => {
     { id: 9, name: 'Blender', icon: <SiBlender size={50} />, color: 'text-orange-500' },
   ];
   return (
-    <div name='skills' className='w-full min-h-screen bg-slate-900 text-gray-300'>
-      <div className='max-w-[1000px] mx-auto p-4 flex flex-col justify-center w-full h-full'>
+    <div name='skills' className='w-full bg-slate-900 text-gray-300 py-20'>
+      <div className='max-w-[1000px] mx-auto p-4 flex flex-col justify-center w-full'>
         <div className='w-full flex justify-center items-center flex-col mb-7'>
           <p className='text-4xl font-bold inline border-b-4 border-cyan-500 text-center'>
             Skills
@@ -27,10 +27,10 @@ const Skills = () => {
           </p>
         </div>
 
-        <div className='w-full grid grid-cols-3 gap-8 text-center py-8'>
+        <div className='w-full grid grid-cols-2 sm:grid-cols-3 gap-4 sm:gap-8 text-center py-8'>
           {skills.map((skill) => (
-            <div 
-              key={skill.id} 
+            <div
+              key={skill.id}
               className='shadow-md shadow-[#040c16] hover:scale-110 duration-300 py-8 rounded-lg bg-slate-800'
             >
               <div className={`flex justify-center ${skill.color}`}>
