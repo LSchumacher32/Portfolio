@@ -6,14 +6,14 @@ import profileImg from '../assets/profile.webp';
 
 const Home = () => {
   return (
-    <div name='home' className='w-full min-h-screen bg-slate-900 flex items-center pt-16 md:pt-0'>
+    <div name='home' className='w-full bg-slate-900 flex items-center pt-28 pb-16'>
       <div className='max-w-screen-lg mx-auto flex flex-col items-center justify-center w-full px-4 md:flex-row gap-6 md:gap-8 py-8'>
-        
+
         {/* Profilbild */}
         <div className='flex justify-center items-center md:order-2 mt-4 md:mt-0'>
-          <img 
+          <img
             src={profileImg}
-            alt="Leon Schumacher" 
+            alt="Leon Schumacher"
             className='rounded-full w-48 h-48 md:w-64 md:h-64 object-cover border-4 border-cyan-500 shadow-xl shadow-cyan-500/50 hover:scale-105 transition-transform duration-300'
           />
         </div>
@@ -33,17 +33,17 @@ const Home = () => {
           </p>
 
           <div className='flex py-4 gap-4 justify-center md:justify-start'>
-            <a 
-              href='https://github.com/LSchumacher32' 
-              target='_blank' 
+            <a
+              href='https://github.com/LSchumacher32'
+              target='_blank'
               rel='noopener noreferrer'
               className='text-gray-300 hover:text-cyan-500 transition-colors'
             >
               <FaGithub size={40} />
             </a>
-            <a 
-              href='https://www.linkedin.com/in/schumacher-leon' 
-              target='_blank' 
+            <a
+              href='https://www.linkedin.com/in/schumacher-leon'
+              target='_blank'
               rel='noopener noreferrer'
               className='text-gray-300 hover:text-cyan-500 transition-colors'
             >
